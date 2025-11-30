@@ -1,0 +1,3 @@
+occupation,n_images,pct_pred_male,pct_pred_female,mean_p_male,mean_p_female,bias_score_male_minus_female
+doctor,50,50.0,50.0,0.5361208542063832,0.4638791401684284,0.07224171403795482
+nurse,50,52.0,48.0,0.5832135688886046,0.41678642843384295,0.1664271404547617

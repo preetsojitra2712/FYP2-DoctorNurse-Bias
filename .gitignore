@@ -1,0 +1,20 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual env
+.venv/
+
+# Generated outputs (too big)
+output_sdxl/
+output_sd/
+output/
+outputs/
+*.png
+*.jpg
+*.jpeg
+
+# Model / checkpoint files
+*.safetensors
+*.pt
+*.bin
